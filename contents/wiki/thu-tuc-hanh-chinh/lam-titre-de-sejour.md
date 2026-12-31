@@ -35,8 +35,6 @@ Các bạn nên chú ý tài khoản mà các bạn làm thủ tục hành chín
 
 Sau khi được xác nhận giấy tờ hợp lệ và đợi đến lúc có titre de séjour. Các bạn sẽ nhận được một giấy chứng nhận được gọi là Attestation de décision favorable. Cho phép các bạn đi lại tự do (một giấy tờ thông hành tạm thời)
 
-![Attestation](attestation.png)
-
 Nếu có giấy chứng nhận này thì các bạn cứ tự tin mà về Việt Nam mà không phải lo nghĩ gì nhiều nhé. Nếu chắc hơn nữa thì các bạn có thể mang theo giấy chứng nhận nhập học tại trường song song khi đi qua hải quan.
 
 ## 4. Tham dự buổi hẹn

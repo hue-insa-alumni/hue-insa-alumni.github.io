@@ -59,8 +59,6 @@ Bao gồm 4 nội dung chính
 
 **Ví dụ về phần mở đầu**
 
-![Demo CV](democv_1_.png)
-
 ### Phần kinh nghiệm làm việc (Expérience)
 
 - Bắt buộc viết theo trình tự thời gian, từ gần nhất đến xa nhất
